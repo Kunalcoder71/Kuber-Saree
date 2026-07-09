@@ -15,8 +15,8 @@ export default function Footer() {
             Your trusted destination for traditional and modern sarees. Celebrating Indian heritage through exquisite fabrics and designs.
           </p>
           <div className="flex gap-3 mt-5">
-            <a href="#" className="w-9 h-9 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-700 transition"><Facebook size={16} /></a>
-            <a href="#" className="w-9 h-9 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-700 transition"><Instagram size={16} /></a>
+            <a href="" className="w-9 h-9 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-700 transition"><Facebook size={16} /></a>
+            <a href="https://www.instagram.com/nameiskunal_/?hl=en" className="w-9 h-9 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-700 transition"><Instagram size={16} /></a>
             <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" className="w-9 h-9 bg-gray-800 rounded-full flex items-center justify-center hover:bg-green-600 transition"><MessageCircle size={16} /></a>
           </div>
         </div>

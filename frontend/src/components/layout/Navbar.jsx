@@ -4,7 +4,7 @@ import { ShoppingCart, Heart, Search, Menu, X, User, LogOut, Package, Settings, 
 import { useAuthStore } from "../../store/authStore";
 import { useCartStore } from "../../store/cartStore";
 import toast from "react-hot-toast";
-
+import logo from '../../assets/logo.png';
 export default function Navbar() {
   const navigate = useNavigate();
   const location = useLocation();
@@ -65,8 +65,15 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 flex-shrink-0">
-            <div className="w-9 h-9 bg-red-800 rounded-full flex items-center justify-center text-white font-bold text-sm">KS</div>
-            <span className="text-xl font-bold text-red-900 hidden sm:block tracking-wide">Kuber Saree</span>
+            <img
+              src={logo}
+              alt="Kuber Saree Logo"
+              className="w-9 h-9 rounded-full object-cover"
+            />
+
+            <span className="text-xl font-bold text-red-900 hidden sm:block tracking-wide">
+              Kuber Saree
+            </span>
           </Link>
 
           {/* Nav Links - desktop */}
